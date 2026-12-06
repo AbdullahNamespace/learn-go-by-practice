@@ -155,5 +155,5 @@ func printArray(arr []int) {
 // ======================
 
 func main() {
-	printArray(fibonacciSequence(readNumber("please enter number")))
+	printArray(fibonacciSequence(readPositiveNumber("please enter number")))
 }
